@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1008,
+  "structure": "umbrella",
+  "slug": "financebrokerbrisbane-152",
+  "project": "home-loan-brokers-brisbane-first-home-3528dd062f138f9b904ff04ea",
+  "parent_t1_ref": "financebrokerbrisbane-015",
+  "node_role": "buffer",
+  "money_target": "financebrokerbrisbane.com.au",
+  "primary_kw": "home loan brokers brisbane first home",
+  "intended_url": "https://sites-e470-2.web.app/home-loan-brokers-brisbane-first-home-3528dd062f138f9b904ff04ea/",
+  "tier": "T2",
+  "writeback_nonce": "850f2dbb00dc15e8",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/home-loan-brokers-brisbane/",
+      "anchor": "the home loan brokers brisbane overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
